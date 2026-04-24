@@ -1,6 +1,5 @@
 import tkinter as tk
 
-# Data
 diseases = {
     "Malaria": {
         "Symptoms": "Fever, chills, sweating",
@@ -24,7 +23,6 @@ diseases = {
     }
 }
 
-# Function to show data in label
 def show_info(disease):
     data = diseases[disease]
     text.set(
@@ -34,13 +32,13 @@ def show_info(disease):
         f"Prevention:\n{data['Prevention']}"
     )
 
-# App window
+
 app = tk.Tk()
 app.title("Disease Detective")
 app.geometry("500x500")
 app.configure(bg="#1e1e2f")  # dark background
 
-# Title
+
 title = tk.Label(
     app,
     text="🩺 Disease Detective",
@@ -50,11 +48,11 @@ title = tk.Label(
 )
 title.pack(pady=10)
 
-# Frame for buttons
+
 frame = tk.Frame(app, bg="#1e1e2f")
 frame.pack(pady=10)
 
-# Buttons
+
 for disease in diseases:
     btn = tk.Button(
         frame,
@@ -68,7 +66,7 @@ for disease in diseases:
     )
     btn.pack(pady=5)
 
-# Output text area
+
 text = tk.StringVar()
 output = tk.Label(
     app,
